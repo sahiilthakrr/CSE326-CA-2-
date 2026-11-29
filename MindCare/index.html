@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MindCare</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="layout">
+    <aside class="sidebar">
+        <div class="brand">🌿 MindCare</div>
+        <nav>
+            <a href="#home" class="active">Dashboard</a>
+            <a href="#tracker">Mood Log</a>
+            <a href="#reflection">Stress Check</a>
+            <a href="#tips">Daily Habits</a>
+        </nav>
+        <div class="note">
+            <strong>Daily Note</strong>
+            <p>Healing isn't linear. Take today one hour at a time.</p>
+        </div>
+    </aside>
+
+    <main id="home">
+        <header>
+            <div>
+                <h1>Good evening</h1>
+                <p>Here is your mental wellness space for today.</p>
+            </div>
+            <div class="avatar">S</div>
+        </header>
+
+        <section class="hero">
+            <div>
+                <span class="pill">MINDFULNESS</span>
+                <h2>Slow down and check in with yourself.</h2>
+                <p>Take two minutes away from screens and noise to reset your mind.</p>
+            </div>
+            
+        </section>
+
+        <section class="grid" id="tracker">
+            <div class="card">
+                
+                <h3>Mood Tracker</h3>
+                <p>How are you feeling right this second?</p>
+                <div class="actions">
+                    <button onclick="selectMood('Happy 😊')">Happy</button>
+                    <button onclick="selectMood('Calm 😌')">Calm</button>
+                    <button onclick="selectMood('Tired 😴')">Tired</button>
+                    <button onclick="selectMood('Stressed 😟')">Stressed</button>
+                </div>
+                <p id="mood-message" class="status"></p>
+            </div>
+
+            <div class="card" id="reflection">
+                
+                <h3>Stress Check</h3>
+                <p>Are you carrying heavy tension today?</p>
+                <div class="actions">
+                    <button onclick="checkStress('yes')">Yes, a little</button>
+                    <button onclick="checkStress('no')">Doing okay</button>
+                </div>
+                <p id="stress-result" class="status"></p>
+            </div>
+
+            <div class="card" id="tips">
+                
+                <h3>Quick Reset</h3>
+                <p>Drink a glass of water, unclench your jaw, and drop your shoulders.</p>
+                <div class="actions">
+                    <button onclick="this.textContent='Done ✓'">Mark Done</button>
+                </div>
+            </div>
+        </section>
+
+        <footer>MindCare &bull; Personal Wellness Space</footer>
+    </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
